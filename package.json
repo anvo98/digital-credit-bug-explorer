@@ -1,0 +1,20 @@
+{
+  "name": "bcs-credit-cucumber",
+  "version": "1.0.0",
+  "description": "Banco Caja Social Credit Automation with Playwright and Cucumber",
+  "scripts": {
+    "test": "cucumber-js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.0.0",
+    "@playwright/test": "^1.40.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}
